@@ -1,0 +1,19 @@
+body {
+    margin: 0;
+    padding: 0px;
+    background: black;
+}
+
+p {
+    font-size: 12px;    
+    line-height: 8px;
+    text-align: justify;
+    -webkit-background-size: cover;
+    background-size: cover;
+
+    background-position: center;
+    background: url(francine.jpg) no-repeat center;
+    background-attachment:local;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: rgb(225, 225, 255, 0);
+}
